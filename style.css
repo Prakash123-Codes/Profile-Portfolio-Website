@@ -15,6 +15,7 @@ body {
   align-items: center ;
   padding: 20px 40px;
   border-bottom: 2px solid #1B2638;
+  position: relative;
  
 }
 
@@ -61,6 +62,21 @@ body {
 
     .nav_links {
         display: none;
+    }
+
+
+
+    .nav_links.active {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        right: 20px;
+        background-color: #101827;
+        padding: 20px;
+        gap: 20px;
+        z-index: 100;
+        
     }
 
 }
