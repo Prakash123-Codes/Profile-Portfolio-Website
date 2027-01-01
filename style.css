@@ -245,26 +245,47 @@ body {
 
 /* Skills grid */
 
-.skills-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-}
 
 .skill-item {
     background-color: #172033;
     color: #CBD5E1;
+
     padding: 20px 10px;
-    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
     border: 1px solid #26364F;
     border-radius: 8px;
+
     transition: 0.3s;
+}
+
+.skill-item img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.skill-item span {
+    font-size: 15px;
 }
 
 .skill-item:hover {
     border-color: #38BDF8;
     color: #38BDF8;
     transform: translateY(-4px);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    width: 100%;
 }
 
 @media (max-width: 768px) {
