@@ -313,3 +313,251 @@ body {
     }
 
 }
+
+
+
+/* Projects Section */
+
+.projects {
+    padding: 80px 50px;
+    background-color: #0B1120;
+}
+
+.projects h2 {
+    color: white;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.projects_intro {
+    color: #CBD5E1;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.projects_container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project_card {
+    background-color: #172033;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s;   
+}
+
+.project_card:hover {
+    transform: translateY(-5px);
+    border-color: #7651D5;
+    box-shadow: 0 0 20px rgba(118, 81, 213, 0.2);
+}
+
+.project_card h3 {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.project_card p {
+    color: #CBD5E1;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.project_tech {
+    color: #60A5FA !important;
+    font-size: 13px !important;
+}
+
+.project_card a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    border: 1px solid #7651D5;
+    border-radius: 5px;
+    padding: 9px 15px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.project_card a:hover {
+    background-color: #7651D5;
+}
+
+@media (max-width: 768px) {
+
+    .projects {
+        padding: 50px 20px;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .projects h2 {
+        font-size: 28px;
+    }
+
+}
+
+/* CERTIFICATES SECTION */
+
+.certificates {
+    padding: 80px 50px;
+    background-color: #0B1120;
+}
+
+.certificates_container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.certificates h2 {
+    color: white;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.certificates_intro {
+    color: #CBD5E1;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+/* Certificate Grid */
+
+.certificates_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Certificate Card */
+
+.certificate_card {
+    background-color: #172033;
+    border: 1px solid #7651D5;
+    border-radius: 12px;
+    padding: 15px;
+    transition: 0.3s;
+}
+
+.certificate_card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(118, 81, 213, 0.3);
+}
+
+/* PDF Preview */
+
+.certificate_Preview {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+/* Certificate Text */
+
+.certificate_card h3 {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.certificate_card p {
+    color: #CBD5E1;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Buttons */
+
+.certificate_buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.certificate_buttons a {
+    color: white;
+    text-decoration: none;
+    border: 1px solid #7651D5;
+    border-radius: 5px;
+    padding: 9px 12px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.certificate_buttons a:hover {
+    background-color: #7651D5;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+
+    .certificates {
+        padding: 50px 20px;
+    }
+
+    .certificate_grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* Contact Section */
+
+.contact {
+    padding: 80px 50px;
+    background-color: #0B1120;
+}
+
+.contact h2 {
+    color: white;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.contact_intro {
+    color: #CBD5E1;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.contact_container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.contact_info {
+    background-color: #172033;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.contact_info h3 {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.contact_info p {
+    color: #CBD5E1;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+

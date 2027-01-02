@@ -18,10 +18,9 @@
         aria-controls="navLinks">
     ☰
     </button>
-      <ul class="nav_links active" id="navLinks">
+      <ul class="nav_links" id="navLinks">
         <li><a href="#home">Home</a></li>
         <li><a href="#about_me">About Me</a></li>
-        <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#certificates">Certificate</a></li>
         <li><a href="#contact">Contact Me</a></li>
@@ -142,9 +141,40 @@
 </section>
 
 
-<section class = "certificates" id="Certificates">
+<section class="projects" id="projects">
+    <h2>My Projects</h2>
 
-    <div class = "certificates-container">
+    <p class="projects_intro">
+        Explore some of the projects I've worked on, 
+        showcasing my skills in data science, machine learning, and Python programming.
+    </p>
+
+    <div class="projects_container">
+        <div class="project_card">
+            <h3>Bank Management system using OOPs</h3>
+            <p>An object-oriented Bank Management System designed to model core banking operations (such as accounts, deposits, withdrawals, and balance inquiries) using OOP principles.</p>
+            <p class ="project_tech">Python</p>
+            <a href="https://github.com/Prakash123-Codes/Bank-Management-system-using-OOPs"
+            target="_blank"
+            rel="noopener noreferrer">View Project</a>
+        </div>
+
+        <div class="project_card">
+            <h3>AI Resume Screening</h3>
+            <p>An AI-powered Streamlit app that matches a resume against a job description using semantic similarity (Sentence Transformers), highlights matching/missing skills, estimates ATS-friendliness, and generates a downloadable PDF report.</p>
+            <p class ="project_tech">Python | Streamlit</p>
+            <a href="https://github.com/Prakash123-Codes/AI-Resume-Screening"
+            target="_blank"
+            rel="noopener noreferrer">View Project</a>
+        </div>
+
+     </div>
+
+</section>
+
+<section class = "certificates" id="certificates">
+
+    <div class = "certificates_container">
 
         <h2>My Certificates</h2>
 
@@ -153,22 +183,81 @@
             I've completed during my learning journey. 
         </p>
 
-        <div class = "certificates-grid">
+        <div class = "certificates_grid">
 
-            #First Certificate
+          
 
             <div class="certificate_card">
-                <h3>Introduction to Python</h3>
-                <img src="assets/certificate1.png" alt="Certificate 1">
-                <p>Issued by: DataCamp</p>
-                <a href="#" target="_blank">View Certificate</a>
-
-            </div>
         
+                <img
+                    src="assets/images/certificate1.png"
+                    class ="certificate_Preview"
+                    title="Introduction to Python Certificate">
+                </img>
+                <h3>Introduction to Python</h3>
+                <p>Issued by: DataCamp</p>
+                
+                <div class="certificate_buttons">
+                    <a href="assets/Certificates/certificate.pdf"
+                    target="_blank">View Certificate</a>
+                    <a href="assets/Certificates/certificate.pdf" download>Download</a>
+
+                </div>
+            </div>
+
+            <div class="certificate_card">
+                <img
+                    src="assets/images/certificate2.png"
+                    class ="certificate_Preview"
+                    title="Intermediate Python Certificate">
+                </img>
+                <h3>Intermediate Python</h3>
+                <p>Issued by: DataCamp</p>
+                
+                <div class="certificate_buttons">
+                    <a href="assets/Certificates/intermediate python.pdf"
+                    target="_blank">View Certificate</a>
+                    <a href="assets/Certificates/intermediate python.pdf" download>Download</a>
+
+                </div>
+            </div>
+
+            <div class="certificate_card">
+                <img
+                    src="assets/images/certificate3.png"
+                    class ="certificate_Preview"
+                    title="Introduction to Applied Data Science with Python Certificate">
+                </img>
+                <h3>Introduction to Applied Data Science with Python</h3>
+                <p>Issued by: Simplilearn</p>
+                
+                <div class="certificate_buttons">
+                    <a href="assets/Certificates/9518451_96861771764743198633 (1).pdf"
+                    target="_blank">View Certificate</a>
+                    <a href="assets/Certificates/9518451_96861771764743198633 (1).pdf" download>Download</a>
+
+                </div>        
         </div>
     </div>
 </section>
+<section class="contact" id="contact">
 
+    <h2>Contact Me</h2>
+
+    <p class="contact_intro">
+        I'm open to opportunities and collaborations.
+        Feel free to reach out to me through the
+        following channels:
+    </p>
+    <div class="contact_container">
+
+        <div class="contact_info">
+            <h3>Let's Connect</h3>
+            <p>Email: abhishekchimariya9@gmail.com</p>
+            <p>LinkedIn: Prakash Chimariya </p>
+            <p>Github: Prakash123-Codes</p>
+        </div>
+    </div>
 
  <script src="script.js"></script>
 
